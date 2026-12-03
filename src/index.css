@@ -94,6 +94,10 @@ a[href] {
   vertical-align: top;
 }
 
+.venue-indent {
+  padding-left: 2em;
+}
+
 .video-container {
   position: relative;
   padding-bottom: 56.25%;

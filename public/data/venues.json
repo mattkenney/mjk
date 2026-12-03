@@ -1,6 +1,14 @@
 {
   "venues": [
     {
+      "name": "Arden Gild Hall",
+      "links": [
+        { "url": "https://ardenconcerts.com/", "text": "ardenconcerts.com" }
+      ],
+      "address": ["2126 The Hwy", "Wilmington, DE 19810"],
+      "capacity": "300"
+    },
+    {
       "name": "Chris' Jazz Cafe",
       "links": [
         { "url": "https://www.chrisjazzcafe.com", "text": "www.chrisjazzcafe.com" }
@@ -26,6 +34,7 @@
         { "url": "https://r5productions.com/events/", "text": "r5productions.com" }
       ],
       "address": ["2125 Chestnut Street", "Philadelphia, PA 19103"],
+      "capacity": "500 Sanctuary, 200 Griffin Hall, 50 Chapel",
       "neighborhood": "Center City"
     },
     {

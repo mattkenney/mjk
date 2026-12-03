@@ -16,6 +16,20 @@ interface Venue {
   aka?: string;
 }
 
+// Wrap after the second list separator; ", " skips thousands commas like "2,500".
+function formatCapacity(capacity: string) {
+  const parts = capacity.split(', ');
+  if (parts.length <= 2) {
+    return capacity;
+  }
+  return (
+    <>
+      {parts.slice(0, 2).join(', ')},<br />
+      <span className="venue-indent">{parts.slice(2).join(', ')}</span>
+    </>
+  );
+}
+
 export function Venues() {
   const [venues, setVenues] = useState([] as Venue[]);
 
@@ -50,7 +64,7 @@ export function Venues() {
                 {venue.address.map(line =>
                   <span key={line}>{line}<br /></span>
                 )}
-                {venue.capacity && <>capacity: {venue.capacity}<br /></>}
+                {venue.capacity && <>capacity: {formatCapacity(venue.capacity)}<br /></>}
                 {venue.neighborhood && <>neighborhood: {venue.neighborhood}<br /></>}
                 {venue.nee && <>n&eacute;e: {venue.nee}<br /></>}
                 {venue.aka && <>AKA: {venue.aka}<br /></>}
